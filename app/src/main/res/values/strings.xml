@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Unscroll</string>
+    <string name="service_description">Unscroll checks which app is open so it can close Instagram and TikTok when you wake up, late at night, and after your daily hour. It does not read your messages or send anything anywhere.</string>
+</resources>
